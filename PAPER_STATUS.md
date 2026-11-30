@@ -8,25 +8,24 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-11-30 02:47:24 UTC
-- Latest workflow run: [46342481635](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/46342481635) · run #24, attempt 1 · failure · schedule
+- Last report build: 2026-11-30 12:21:30 UTC
+- Latest workflow run: [46417669476](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/46417669476) · run #25, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-11-28 00:00:00 UTC
-- Latest account event: 2026-11-30 02:46:53 UTC
+- Latest account event: 2026-11-30 12:21:00 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC market-data coverage
 
-- Coverage state: **READY**
+- Coverage state: **VERIFIED — SNAPSHOT ONLY**
 - Active USDT-settled trading contracts: 1090
 - Contracts with at least 60 aligned daily beta returns: 917
 - Contracts excluded for insufficient rolling history: 173
 - Latest completed daily bar (UTC ms): 1795910400000
-- Portfolio decision status: `DAILY_REFRESH_BLOCKED:ExecutionImpactExceeded:Modeled shortfall 10.14198782961460446247465000 bps exceeds limit 10 bps`
+- Portfolio decision status: `RETRY_EXECUTION_BLOCKED`
 
-The full eligible USDT cross-section must pass the rolling-history, ticker and latest-bar gates before a daily portfolio decision.
+The complete eligible USDT universe is evaluated through the rolling-history gate at each daily decision. Snapshot-only runs reuse the last verified daily gate and do not recompute the ranking.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
-\n### BAB daily ranking preview\n\nResearch ranks include assets excluded from executable sizing; execution eligibility is shown separately in exclusions.\n\n**Lowest-beta long candidates**\n- AKE_USDT: β(BTC)=-2.974032433974321\n- SOXS_USDT: β(BTC)=-2.3387820374541035\n- SKDD_USDT: β(BTC)=-1.7026596484176328\n\n**Highest-beta short candidates**\n- SI_USDT: β(BTC)=4.522326227025976\n- MSTU_USDT: β(BTC)=3.7887373830064104\n- CATE_USDT: β(BTC)=3.185140150139323
 ## Current performance
 
 | Metric | Value |
@@ -91,7 +90,7 @@ At each rebalance, the quieter leg receives the larger share using inverse 30-co
 
 ## Next workflow action
 
-The complete eligible USDT cross-section passed the rolling-history and execution-data gates for the latest daily decision. The next ranking occurs after a new completed UTC daily candle.
+The latest daily decision has already been processed. Intervening five-minute runs only mark the existing paper positions and update equity, funding and risk; the next ranking occurs after a new completed UTC daily candle.
 
 The daily decision watermark is maintained by the persistent paper state. A new ranking is performed only after the next completed UTC daily candle and a passing rolling-window and execution-data gate.
 
