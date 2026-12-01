@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-bab-100usdt-v1`
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-11-30 12:21:30 UTC
-- Latest workflow: [46417669476](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/46417669476)
-- Recorded primary events: **14**
+- Generated: 2026-12-01 02:43:39 UTC
+- Latest workflow: [46562728631](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/46562728631)
+- Recorded primary events: **18**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -25,5 +25,9 @@
 | 2026-11-29 04:01:44 UTC | USELESS_USDT | short | CLOSED | 1300 | 0.07396 | 0.019229600 | — | — | `daily_portfolio_decision-daily-1795824000000` |
 | 2026-11-29 04:01:56 UTC | SOXS_USDT | long | OPENED | 2 | 52.83 | 0.021132 | — | — | `daily_portfolio_decision-daily-1795824000000` |
 | 2026-11-29 04:01:56 UTC | MSTU_USDT | short | OPENED | 11 | 9.41 | 0.020702 | — | — | `daily_portfolio_decision-daily-1795824000000` |
+| 2026-12-01 02:43:04 UTC | SOXS_USDT | long | CLOSED | 2 | 52.83 | 0.021132 | — | — | `daily_portfolio_decision-daily-1795996800000` |
+| 2026-12-01 02:43:04 UTC | MSTU_USDT | short | CLOSED | 11 | 9.41 | 0.020702 | — | — | `daily_portfolio_decision-daily-1795996800000` |
+| 2026-12-01 02:43:14 UTC | SOXS_USDT | long | OPENED | 1 | 46.44 | 0.009288 | — | — | `daily_portfolio_decision-daily-1795996800000` |
+| 2026-12-01 02:43:14 UTC | BULLA_USDT | short | OPENED | 1670 | 0.05062784431137724550898203593 | 0.016909700 | — | — | `daily_portfolio_decision-daily-1795996800000` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
