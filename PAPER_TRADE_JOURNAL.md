@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-bab-100usdt-v1`
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-04 09:20:41 UTC
-- Latest workflow: [47304978116](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/47304978116)
-- Recorded primary events: **24**
+- Generated: 2026-12-04 18:05:29 UTC
+- Latest workflow: [47393769290](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/47393769290)
+- Recorded primary events: **28**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -35,5 +35,9 @@
 | 2026-12-02 15:55:47 UTC | MSTU_USDT | short | OPENED | 6 | 10.27 | 0.012324 | — | — | `daily_portfolio_decision-daily-1796083200000` |
 | 2026-12-03 17:38:06 UTC | 1982 | — | FUNDING | — | — | — | — | -0.00 | `paper_risk_update-risk-1796319486793` |
 | 2026-12-03 17:38:06 UTC | 2076 | — | FUNDING | — | — | — | — | 0.00 | `paper_risk_update-risk-1796319486793` |
+| 2026-12-04 18:05:00 UTC | SOXS_USDT | long | CLOSED | 1 | 44.92 | 0.008984 | — | — | `paper_entry_retry-snapshot-1796407500524` |
+| 2026-12-04 18:05:00 UTC | MSTU_USDT | short | CLOSED | 6 | 10.27 | 0.012324 | — | — | `paper_entry_retry-snapshot-1796407500524` |
+| 2026-12-04 18:05:07 UTC | SOXS_USDT | long | OPENED | 2 | 45.92 | 0.018368 | — | — | `paper_entry_retry-snapshot-1796407500524` |
+| 2026-12-04 18:05:07 UTC | MSTU_USDT | short | OPENED | 17 | 5.79 | 0.019686 | — | — | `paper_entry_retry-snapshot-1796407500524` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
