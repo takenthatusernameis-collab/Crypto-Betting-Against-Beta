@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-04T18:05:00.524000+00:00",
+  "last_run_utc": "2026-12-05T00:56:37.075000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-bab-100usdt-v1",
     "cash": "98.86642690000000000000000000",
@@ -42,21 +42,19 @@
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "83.12061890000000000000000000",
+      "calendar_day_starting_nav": "92.88061890000000000000000000",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "99.62642690000000000000000000",
-      "peak_timestamp_ms": 1796407507335,
-      "risk_window_reset_at_ms": 1796407507335,
-      "risk_window_reset_reason": "daily_portfolio_full_refresh_retry",
-      "starting_nav": "99.62642690000000000000000000",
-      "starting_reference": "daily_portfolio_full_refresh_retry",
-      "starting_timestamp_ms": 1796407507335,
+      "peak_nav": "115.0164269000000000000000000",
+      "peak_timestamp_ms": 1796432197075,
+      "starting_nav": "92.88061890000000000000000000",
+      "starting_reference": "previous_utc_day_last_snapshot",
+      "starting_timestamp_ms": 1796428800000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-04"
+      "utc_date": "2026-12-05"
     },
     "equity_curve": [
       {
@@ -647,16 +645,263 @@
         "short_notional_usdt": "40.08",
         "timestamp_ms": 1796375997140,
         "utc_date": "2026-12-04"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "115.0164269000000000000000000",
+        "daily_return_pct": "23.83253714516323060375300750",
+        "daily_starting_nav": "92.88061890000000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "92.88061890000000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.620290292638190101869700840",
+        "long_notional_usdt": "97.96",
+        "nav": "115.0164269000000000000000000",
+        "roi_pct": "15.0164269000000000000000000",
+        "short_notional_usdt": "88.4",
+        "timestamp_ms": 1796432197075,
+        "utc_date": "2026-12-05"
       }
     ],
     "fees_paid": "0.391073100",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1796256000000,
+    "last_decision_attempt_daily_bar_ms": 1796342400000,
     "last_processed_daily_bar_ms": 1796083200000,
-    "last_snapshot_ms": 1796375997140,
+    "last_snapshot_ms": 1796432197075,
     "liquidation_shortfall_usdt": "0",
     "partial_realized_net_pnls": [],
-    "pending_entry_signal": null,
+    "pending_entry_signal": {
+      "attempt_count": 0,
+      "daily_bar_timestamp_ms": 1796342400000,
+      "executable_longs": [
+        {
+          "candidate_key": "mexc:1982",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-1.7079550577392015",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1982,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2140",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-1.2146753907434245",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2140,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2219",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-1.1973878911169797",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2219,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1967",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-1.1182343114798896",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1967,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1981",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.9083685889426572",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1981,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1776",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.69564990288119",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1776,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2119",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.3888732021601805",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2119,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2429",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.3347895023203415",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2429,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2190",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.29011328846326945",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2190,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2201",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "long",
+          "distance_pct": "-0.24869375524556986",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2201,
+          "semi_cycle_direction": null
+        }
+      ],
+      "executable_shorts": [
+        {
+          "candidate_key": "mexc:1538",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "4.117382309019936",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1538,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2409",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "3.0547917067217614",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2409,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2076",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "2.894935808368877",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2076,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1790",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "2.2972915035398516",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1790,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1620",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "2.1462325164428315",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1620,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:687",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "2.1126751904214043",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 687,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1499",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "1.8813770905061602",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1499,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1195",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "1.83615535204205",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1195,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1206",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "1.819583367867721",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1206,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1861",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1796342400000,
+          "direction": "short",
+          "distance_pct": "1.8144946994763962",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1861,
+          "semi_cycle_direction": null
+        }
+      ],
+      "last_attempt_ms": null
+    },
     "positions": [
       {
         "category": "crypto",
@@ -668,9 +913,9 @@
         "instrument_id": 1982,
         "last_funding_timestamp_ms": 1796407507335,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "45.96",
-        "last_raw_unrealized_pnl_usdt": "0.08",
-        "last_recognized_unrealized_pnl_usdt": "0.08",
+        "last_mark_price": "48.98",
+        "last_raw_unrealized_pnl_usdt": "6.12",
+        "last_recognized_unrealized_pnl_usdt": "6.12",
         "leverage": "2",
         "liquidation_price": "24.117184",
         "lowest_since_entry": "45.92",
@@ -690,9 +935,9 @@
         "instrument_id": 2076,
         "last_funding_timestamp_ms": 1796407507335,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "5.75",
-        "last_raw_unrealized_pnl_usdt": "0.68",
-        "last_recognized_unrealized_pnl_usdt": "0.68",
+        "last_mark_price": "5.2",
+        "last_raw_unrealized_pnl_usdt": "10.03",
+        "last_recognized_unrealized_pnl_usdt": "10.03",
         "leverage": "2",
         "liquidation_price": "8.539092",
         "lowest_since_entry": "5.79",
@@ -711,9 +956,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "9d9b74617846fb65781453935a408ac6ba8deff04834d8f816556b89b6496e20",
-    "commit_sha": "4975c6ac12dcc9203ddc7a9aaa8b0aee408264e3",
+    "batch_hash": "0f94345904c596103522da6105a1c4f1a189611ffd6738f96ebc64e538b0ccd7",
+    "commit_sha": "4981f5d78aaddc25fe956b471affe69097b94a40",
     "created": true,
-    "path": "events/2026/12/snapshot-1796407500524.json"
+    "path": "events/2026/12/risk-1796432197075.json"
   }
 }
