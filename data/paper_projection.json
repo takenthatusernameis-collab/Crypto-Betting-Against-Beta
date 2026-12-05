@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-05T08:32:53.815000+00:00",
+  "last_run_utc": "2026-12-05T17:28:34.173000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-bab-100usdt-v1",
     "cash": "98.86642690000000000000000000",
@@ -46,8 +46,8 @@
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "115.0164269000000000000000000",
-      "peak_timestamp_ms": 1796432197075,
+      "peak_nav": "122.3364269000000000000000000",
+      "peak_timestamp_ms": 1796491714173,
       "starting_nav": "92.88061890000000000000000000",
       "starting_reference": "previous_utc_day_last_snapshot",
       "starting_timestamp_ms": 1796428800000,
@@ -664,17 +664,36 @@
         "short_notional_usdt": "88.4",
         "timestamp_ms": 1796432197075,
         "utc_date": "2026-12-05"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "122.3364269000000000000000000",
+        "daily_return_pct": "31.71362158096041713606626280",
+        "daily_starting_nav": "92.88061890000000000000000000",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "92.88061890000000000000000000",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.388629734452380021244514540",
+        "long_notional_usdt": "93.38",
+        "nav": "122.3364269000000000000000000",
+        "roi_pct": "22.3364269000000000000000000",
+        "short_notional_usdt": "76.5",
+        "timestamp_ms": 1796491714173,
+        "utc_date": "2026-12-05"
       }
     ],
     "fees_paid": "0.391073100",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1796342400000,
     "last_processed_daily_bar_ms": 1796083200000,
-    "last_snapshot_ms": 1796432197075,
+    "last_snapshot_ms": 1796491714173,
     "liquidation_shortfall_usdt": "0",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 1,
+      "attempt_count": 2,
       "daily_bar_timestamp_ms": 1796342400000,
       "executable_longs": [
         {
@@ -900,7 +919,7 @@
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": 1796459573815
+      "last_attempt_ms": 1796491714173
     },
     "positions": [
       {
@@ -913,9 +932,9 @@
         "instrument_id": 1982,
         "last_funding_timestamp_ms": 1796407507335,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "48.98",
-        "last_raw_unrealized_pnl_usdt": "6.12",
-        "last_recognized_unrealized_pnl_usdt": "6.12",
+        "last_mark_price": "46.69",
+        "last_raw_unrealized_pnl_usdt": "1.54",
+        "last_recognized_unrealized_pnl_usdt": "1.54",
         "leverage": "2",
         "liquidation_price": "24.117184",
         "lowest_since_entry": "45.92",
@@ -935,9 +954,9 @@
         "instrument_id": 2076,
         "last_funding_timestamp_ms": 1796407507335,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "5.2",
-        "last_raw_unrealized_pnl_usdt": "10.03",
-        "last_recognized_unrealized_pnl_usdt": "10.03",
+        "last_mark_price": "4.5",
+        "last_raw_unrealized_pnl_usdt": "21.93",
+        "last_recognized_unrealized_pnl_usdt": "21.93",
         "leverage": "2",
         "liquidation_price": "8.539092",
         "lowest_since_entry": "5.79",
@@ -956,9 +975,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "142cf5587f6594bfdddec7e857a5366de2a8ecb31e4359c6468676d69056a316",
-    "commit_sha": "70fce6ea2b3f43b89189b79650dc6fb28dcad780",
+    "batch_hash": "d23bb98579a129c660bebb60e6441021247a006f4a1bf0799c267768fe39265d",
+    "commit_sha": "4b51686db824cbbea22780f5b3cd26a69ea53fed",
     "created": true,
-    "path": "events/2026/12/snapshot-1796459573815.json"
+    "path": "events/2026/12/snapshot-1796491714173.json"
   }
 }
