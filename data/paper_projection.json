@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-05T00:56:37.075000+00:00",
+  "last_run_utc": "2026-12-05T08:32:53.815000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-bab-100usdt-v1",
     "cash": "98.86642690000000000000000000",
@@ -674,7 +674,7 @@
     "liquidation_shortfall_usdt": "0",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": {
-      "attempt_count": 0,
+      "attempt_count": 1,
       "daily_bar_timestamp_ms": 1796342400000,
       "executable_longs": [
         {
@@ -900,7 +900,7 @@
           "semi_cycle_direction": null
         }
       ],
-      "last_attempt_ms": null
+      "last_attempt_ms": 1796459573815
     },
     "positions": [
       {
@@ -956,9 +956,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "0f94345904c596103522da6105a1c4f1a189611ffd6738f96ebc64e538b0ccd7",
-    "commit_sha": "4981f5d78aaddc25fe956b471affe69097b94a40",
+    "batch_hash": "142cf5587f6594bfdddec7e857a5366de2a8ecb31e4359c6468676d69056a316",
+    "commit_sha": "70fce6ea2b3f43b89189b79650dc6fb28dcad780",
     "created": true,
-    "path": "events/2026/12/risk-1796432197075.json"
+    "path": "events/2026/12/snapshot-1796459573815.json"
   }
 }
