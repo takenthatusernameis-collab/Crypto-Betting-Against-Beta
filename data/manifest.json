@@ -59857,9 +59857,9 @@
   "last_daily_workflow_bar_ms": 1796428800000,
   "last_processed_daily_bar_ms": 1796083200000,
   "last_research_daily_bar_ms": 1796428800000,
-  "last_snapshot_ms": 1796563146141,
+  "last_snapshot_ms": 1796592140111,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1796563146141
+  "updated_at_ms": 1796592140111
 }
