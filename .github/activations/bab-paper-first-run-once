@@ -6,3 +6,4 @@ Fifth activation: verify full-USDT-universe rolling 90-day BAB ranking and ATR-s
 Sixth activation: verify ATR-safe filtering for fresh and persisted BAB entry rankings.
 Seventh activation: refresh the BAB status page with verified rolling-window coverage and snapshot-specific reporting.
 Eighth activation: verify bulk REST ticker fallback and accurate BAB status after a blocked WS handshake.
+Ninth activation: one-shot reset of failed daily decision attempt for 2026-12-07 UTC candle (1796601600000), followed by a full BAB MEXC ranking and forward-paper decision; preserve immutable ledger, prior equity, and all execution/risk gates.
