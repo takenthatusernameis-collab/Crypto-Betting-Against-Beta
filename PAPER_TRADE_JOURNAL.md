@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-bab-100usdt-v1`
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-08 01:57:46 UTC
-- Latest workflow: [47966219835](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/47966219835)
-- Recorded primary events: **36**
+- Generated: 2026-12-08 12:27:32 UTC
+- Latest workflow: [48059632034](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/48059632034)
+- Recorded primary events: **40**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -47,5 +47,9 @@
 | 2026-12-07 02:45:29 UTC | EVAA_USDT | short | CLOSED | 223.9 | 0.4657 | 0.00000 | — | — | `daily_portfolio_decision-daily-1796515200000` |
 | 2026-12-07 02:45:39 UTC | SOXS_USDT | long | OPENED | 2 | 48.31 | 0.019324 | — | — | `daily_portfolio_decision-daily-1796515200000` |
 | 2026-12-07 02:45:39 UTC | EVAA_USDT | short | OPENED | 251.1 | 0.4539550776583034647550776583 | 0.00000 | — | — | `daily_portfolio_decision-daily-1796515200000` |
+| 2026-12-08 12:26:57 UTC | SOXS_USDT | long | CLOSED | 2 | 48.31 | 0.019324 | — | — | `paper_entry_retry-snapshot-1796732817280` |
+| 2026-12-08 12:26:57 UTC | EVAA_USDT | short | CLOSED | 251.1 | 0.4539550776583034647550776583 | 0.00000 | — | — | `paper_entry_retry-snapshot-1796732817280` |
+| 2026-12-08 12:27:04 UTC | SOXS_USDT | long | OPENED | 2 | 49.57 | 0.019828 | — | — | `paper_entry_retry-snapshot-1796732817280` |
+| 2026-12-08 12:27:04 UTC | EVAA_USDT | short | OPENED | 264.7 | 0.4466352852285606346807706838 | 0.00000 | — | — | `paper_entry_retry-snapshot-1796732817280` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
