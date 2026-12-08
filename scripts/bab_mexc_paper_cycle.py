@@ -28,6 +28,69 @@ MIN_BETA_OBSERVATIONS = 60
 ACCOUNT_ID = "mexc-usdt-forward-bab-100usdt-v1"
 STRATEGY_ID = "crypto-bab-low-beta-long-high-beta-short-v1"
 
+# Explicit MEXC instrument metadata is authoritative; ticker heuristics are a
+# narrow fallback for well-known currency/commodity/stablecoin base symbols.
+_STABLECOIN_BASES = {
+    "USDT", "USDC", "USDE", "DAI", "FDUSD", "TUSD", "USDP", "PYUSD",
+    "USDS", "USD1", "USDG", "USDD", "BUSD", "USTC", "FRAX", "USDX",
+}
+_FX_BASES = {
+    "EUR", "GBP", "JPY", "CHF", "AUD", "BRL", "TRY", "CAD", "NZD",
+    "SGD", "HKD", "CNY", "CNH", "INR", "KRW", "MXN", "ZAR", "RUB",
+    "PLN", "SEK", "NOK", "DKK", "CZK", "HUF", "ILS", "AED", "SAR",
+    "THB", "IDR", "PHP", "MYR", "TWD", "ARS", "CLP", "COP", "PEN",
+    "NGN", "KES", "EGP", "PKR", "BDT", "VND",
+}
+_COMMODITY_BASES = {
+    "XAU", "XAG", "XPT", "XPD", "GOLD", "SILVER", "PLATINUM",
+    "PALLADIUM", "COPPER", "OIL", "WTI", "BRENT", "NGAS", "NATGAS",
+    "GAS", "WHEAT", "CORN", "SOY", "SUGAR", "COFFEE", "COTTON",
+}
+
+
+def bab_instrument_exclusion_reason(instrument: dict[str, Any]) -> str | None:
+    """Exclude non-equity proxy classes using MEXC labels plus conservative symbol fallbacks.
+
+    Unknown labels remain eligible for beta ranking; this filter is not a
+    general-purpose ticker-name classifier and never imposes a beta floor.
+    """
+    base = str(instrument.get("base_asset") or
+               str(instrument.get("symbol", "")).split("_", 1)[0]).strip().upper()
+    label_values = (
+        instrument.get("category"),
+        instrument.get("raw_category_labels"),
+        instrument.get("raw_display_name"),
+    )
+    labels = " ".join(
+        str(value).strip().lower()
+        for value in label_values
+        if value is not None
+    )
+    compact = " ".join(labels.replace("_", " ").replace("-", " ").split())
+
+    # ETF is checked before equity because MEXC's broad equity label may also
+    # describe exchange-traded funds. Leveraged/inverse fund names are ETFs too.
+    if any(marker in compact for marker in (
+        "etf", "exchange traded fund", "exchange-traded fund",
+        "inverse fund", "leveraged fund",
+    )):
+        return "ETF"
+    if any(marker in compact for marker in (
+        "stablecoin", "stable coin", "fiat pegged", "fiat-pegged",
+    )) or base in _STABLECOIN_BASES:
+        return "STABLECOIN"
+    if any(marker in compact for marker in (
+        "commodity", "commodities", "precious metal", "energy",
+        "oil", "natural gas", "gold", "silver", "copper", "agriculture",
+    )) or base in _COMMODITY_BASES:
+        return "COMMODITY"
+    if any(marker in compact for marker in (
+        "forex", "foreign exchange", "fx pair", "currency pair",
+    )) or base in _FX_BASES:
+        return "FX"
+    return None
+
+
 
 def fetch_bab_tickers_with_rest_fallback(
     client: Any,
@@ -156,6 +219,10 @@ def rank_bab_mexc_universe(
     for iid, instrument in normalized.items():
         symbol = str(instrument.get("symbol", iid))
         if iid == benchmark_id or not bool(instrument.get("usdt_account_eligible")):
+            continue
+        exclusion_reason = bab_instrument_exclusion_reason(instrument)
+        if exclusion_reason is not None:
+            excluded.append(f"{symbol}:{exclusion_reason}")
             continue
         if tickers.get(iid) is None:
             excluded.append(f"{symbol}:MISSING_TICKER")
