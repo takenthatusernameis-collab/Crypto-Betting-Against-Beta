@@ -69,7 +69,7 @@ def test_bab_selects_lowest_beta_long_and_highest_beta_short() -> None:
 
 
 
-def test_bab_excludes_etfs_stablecoins_commodities_and_fx_but_keeps_negative_beta_equities() -> None:
+def test_bab_excludes_non_equities_and_keeps_negative_beta_equities() -> None:
     start = 1_700_000_000_000
     benchmark_returns = [0.012 * ((i % 7) - 3) for i in range(100)]
     low_returns = [-0.25 * value for value in benchmark_returns]
@@ -86,14 +86,40 @@ def test_bab_excludes_etfs_stablecoins_commodities_and_fx_but_keeps_negative_bet
         8: _history([0.4 * value for value in benchmark_returns], start),
     }
     instruments = [
-        {"instrument_id": 1, "symbol": "BTC_USDT", "base_asset": "BTC", "usdt_account_eligible": True},
-        {"instrument_id": 2, "symbol": "LOW_USDT", "base_asset": "LOW", "category": "equity", "usdt_account_eligible": True},
-        {"instrument_id": 3, "symbol": "MID_USDT", "base_asset": "MID", "category": "equity", "usdt_account_eligible": True},
-        {"instrument_id": 4, "symbol": "HIGH_USDT", "base_asset": "HIGH", "category": "equity", "usdt_account_eligible": True},
-        {"instrument_id": 5, "symbol": "SOXS_USDT", "base_asset": "SOXS", "category": "equity", "raw_display_name": "Direxion Daily Semiconductor Bear 3X Shares ETF", "usdt_account_eligible": True},
-        {"instrument_id": 6, "symbol": "USDC_USDT", "base_asset": "USDC", "category": "crypto", "usdt_account_eligible": True},
-        {"instrument_id": 7, "symbol": "XAU_USDT", "base_asset": "XAU", "category": "precious_metal", "usdt_account_eligible": True},
-        {"instrument_id": 8, "symbol": "EUR_USDT", "base_asset": "EUR", "category": "fx", "usdt_account_eligible": True},
+        {
+            "instrument_id": 1, "symbol": "BTC_USDT", "base_asset": "BTC",
+            "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 2, "symbol": "LOW_USDT", "base_asset": "LOW",
+            "category": "equity", "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 3, "symbol": "MID_USDT", "base_asset": "MID",
+            "category": "equity", "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 4, "symbol": "HIGH_USDT", "base_asset": "HIGH",
+            "category": "equity", "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 5, "symbol": "SOXS_USDT", "base_asset": "SOXS",
+            "category": "equity",
+            "raw_display_name": "Direxion Daily Semiconductor Bear 3X Shares ETF",
+            "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 6, "symbol": "USDC_USDT", "base_asset": "USDC",
+            "category": "crypto", "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 7, "symbol": "XAU_USDT", "base_asset": "XAU",
+            "category": "precious_metal", "usdt_account_eligible": True,
+        },
+        {
+            "instrument_id": 8, "symbol": "EUR_USDT", "base_asset": "EUR",
+            "category": "fx", "usdt_account_eligible": True,
+        },
     ]
     as_of = start + 100 * DAY
     tickers = {iid: {"last_price": "100"} for iid in histories}
