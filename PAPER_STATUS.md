@@ -8,10 +8,10 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-08 12:27:32 UTC
-- Latest workflow run: [48059632034](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/48059632034) · run #42, attempt 1 · success · schedule
+- Last report build: 2026-12-08 12:48:32 UTC
+- Latest workflow run: [48063205519](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/48063205519) · run #43, attempt 1 · success · workflow_dispatch
 - Latest processed daily candle: 2026-12-06 00:00:00 UTC
-- Latest account event: 2026-12-08 12:26:57 UTC
+- Latest account event: 2026-12-08 12:47:50 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -22,7 +22,7 @@
 - Contracts with at least 60 aligned daily beta returns: 935
 - Contracts excluded for insufficient rolling history: 165
 - Latest completed daily bar (UTC ms): 1796601600000
-- Portfolio decision status: `RETRY_PAIR_REBUILT`
+- Portfolio decision status: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
 
 The complete eligible USDT universe is evaluated through the rolling-history gate at each daily decision. Snapshot-only runs reuse the last verified daily gate and do not recompute the ranking.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
@@ -31,17 +31,17 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **118.24606090 USDT** |
-| Total return | +18.246% |
+| **NAV** | **114.34496090 USDT** |
+| Total return | +14.345% |
 | Cash | 118.24319090 USDT |
-| Unrealized P&L | +0.00287000 USDT |
+| Unrealized P&L | -3.89823000 USDT |
 | Fees paid | 0.52333910 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 0.00000000 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.839× NAV |
-| Net exposure | 0.161× NAV |
-| Current drawdown from risk-window peak | +0.000% |
+| Gross exposure | 1.927× NAV |
+| Net exposure | 0.201× NAV |
+| Current drawdown from risk-window peak | -3.299% |
 | Lifetime / cross-session maximum drawdown | -39.970% |
 | Worst risk-session maximum drawdown | -24.430% |
 | Sharpe ratio | Unavailable — sample gate not met |
@@ -72,13 +72,14 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-07 00:00:00 UTC | 113.81209490 | 113.81209490 | +0.000% | 1 |
 | 2026-12-07 02:45:39 UTC | 113.81491890 | 114.49924890 | +0.000% | 2 |
 | 2026-12-08 00:00:00 UTC | 114.49924890 | 121.51156890 | +0.000% | 1 |
+| 2026-12-08 12:27:04 UTC | 118.24606090 | 114.34496090 | -3.299% | 1 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| SOXS_USDT | long | 2 | 49.57 | 49.58 | 99.160000 |
-| EVAA_USDT | short | 264.7 | 0.4466352852285606346807706838 | 0.4467 | 118.241490 |
+| SOXS_USDT | long | 2 | 49.57 | 49.35 | 98.700000 |
+| EVAA_USDT | short | 264.7 | 0.4466352852285606346807706838 | 0.4597 | 121.682590 |
 
 ## Primary path — equal exposure
 
