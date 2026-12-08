@@ -60112,9 +60112,9 @@
   "last_daily_workflow_bar_ms": 1796601600000,
   "last_processed_daily_bar_ms": 1796515200000,
   "last_research_daily_bar_ms": 1796601600000,
-  "last_snapshot_ms": 1796695033147,
+  "last_snapshot_ms": 1796732817280,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1796695033147
+  "updated_at_ms": 1796732817280
 }
