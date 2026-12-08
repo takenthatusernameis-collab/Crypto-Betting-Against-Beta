@@ -9,9 +9,55 @@ from scripts.bab_mexc_paper_cycle import (
     refresh_bab_rolling_history,
     filter_bab_positive_stop_longs,
     fetch_bab_tickers_with_rest_fallback,
+    reset_failed_daily_decision_watermark,
 )
 
 DAY = 86_400_000
+
+
+def test_one_shot_daily_reset_rearms_only_failed_unprocessed_bar() -> None:
+    processed = 1_796_515_200_000
+    attempted = 1_796_601_600_000
+    state = {
+        "last_processed_daily_bar_ms": processed,
+        "last_decision_attempt_daily_bar_ms": attempted,
+        "pending_entry_signal": None,
+        "daily_risk": {"stop_triggered": False},
+        "positions": [{"symbol": "SOXS_USDT", "side": "long"}],
+    }
+
+    result = reset_failed_daily_decision_watermark(state, attempted)
+
+    assert result == (processed, attempted)
+    assert state["last_decision_attempt_daily_bar_ms"] == processed
+    assert state["last_processed_daily_bar_ms"] == processed
+    assert state["positions"] == [{"symbol": "SOXS_USDT", "side": "long"}]
+
+
+def test_one_shot_daily_reset_fails_closed_for_wrong_or_latched_state() -> None:
+    processed = 1_796_515_200_000
+    attempted = 1_796_601_600_000
+    base = {
+        "last_processed_daily_bar_ms": processed,
+        "last_decision_attempt_daily_bar_ms": attempted,
+        "pending_entry_signal": None,
+        "daily_risk": {"stop_triggered": False},
+    }
+    invalid_states = [
+        ({**base, "last_decision_attempt_daily_bar_ms": attempted + DAY}, attempted),
+        ({**base, "last_processed_daily_bar_ms": attempted}, attempted),
+        ({**base, "pending_entry_signal": {"daily_bar_timestamp_ms": attempted}}, attempted),
+        ({**base, "daily_risk": {"stop_triggered": True}}, attempted),
+        ({**base, "emergency_liquidation_pending": True}, attempted),
+    ]
+
+    for state, expected in invalid_states:
+        try:
+            reset_failed_daily_decision_watermark(state, expected)
+        except RuntimeError:
+            pass
+        else:
+            raise AssertionError("Unsafe daily-check reset must fail closed")
 
 
 def _history(asset_returns: list[float], start: int) -> list[dict]:
