@@ -4,7 +4,9 @@
 
 This workflow runs an independent, paper-only MEXC USDT perpetual simulation. It reuses the public MEXC market-data, execution-cost, funding, immutable event-ledger, recovery and snapshot architecture maintained in the `high-vs-low` paper project. The BAB repository supplies the signal.
 
-At each newly completed UTC daily candle, the strategy estimates each eligible USDT perpetual's 90-observation rolling OLS beta to BTC using at least 60 aligned daily returns. The lowest-beta eligible contract is the long; the highest-beta eligible contract is the short. The selected contracts must be distinct. The benchmark itself is excluded from trading. The daily candle watermark and one-decision-per-bar guard prevent duplicate portfolio decisions.
+At each newly completed UTC daily candle, the strategy estimates each eligible USDT perpetual's 90-observation rolling OLS beta to BTC using at least 60 aligned daily returns. The lowest-beta eligible contract is the long; the highest-beta eligible contract is the short. There is no positive-beta floor or other arbitrary beta cutoff: negative-beta and near-zero-beta instruments remain rankable when they are otherwise eligible. The selected contracts must be distinct. The benchmark itself is excluded from trading. The daily candle watermark and one-decision-per-bar guard prevent duplicate portfolio decisions.
+
+Before beta estimation, the ranking excludes instruments identified as ETFs (including inverse and leveraged ETFs), stablecoins, commodity/precious-metal/energy exposures, and FX/currency pairs. MEXC's normalized category, raw category labels and display name are used first; exact base-symbol fallbacks cover common stablecoin, commodity and fiat-currency codes when provider labels are absent. Unknown classifications are retained rather than guessed away. Every exclusion is recorded with its reason in the ranking diagnostics.
 
 ## Portfolio paths
 
