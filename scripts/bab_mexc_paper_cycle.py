@@ -28,6 +28,41 @@ MIN_BETA_OBSERVATIONS = 60
 ACCOUNT_ID = "mexc-usdt-forward-bab-100usdt-v1"
 STRATEGY_ID = "crypto-bab-low-beta-long-high-beta-short-v1"
 
+
+def reset_failed_daily_decision_watermark(
+    state: dict[str, Any],
+    expected_daily_bar_ms: int,
+) -> tuple[int, int]:
+    """Re-arm one explicitly identified failed daily attempt without rewriting state.
+
+    The state event chain remains append-only. This only lowers the in-memory
+    attempt watermark when the named candle was attempted but never processed.
+    """
+    if not isinstance(state, dict):
+        raise RuntimeError("Cannot reset the daily check without a restored paper state")
+    expected = int(expected_daily_bar_ms)
+    processed_value = state.get("last_processed_daily_bar_ms")
+    attempted_value = state.get(
+        "last_decision_attempt_daily_bar_ms", processed_value
+    )
+    if expected <= 0 or processed_value is None or attempted_value is None:
+        raise RuntimeError("Daily-check reset requires both attempt and processed watermarks")
+    processed = int(processed_value)
+    attempted = int(attempted_value)
+    if attempted != expected or processed >= expected:
+        raise RuntimeError(
+            "Daily-check reset refused: restored watermarks do not match the "
+            f"requested unprocessed candle (processed={processed}, "
+            f"attempted={attempted}, expected={expected})"
+        )
+    if state.get("pending_entry_signal") is not None:
+        raise RuntimeError("Daily-check reset refused while a frozen entry signal is pending")
+    risk = state.get("daily_risk") or {}
+    if risk.get("stop_triggered") or state.get("emergency_liquidation_pending"):
+        raise RuntimeError("Daily-check reset refused while an emergency stop/flatten is latched")
+    state["last_decision_attempt_daily_bar_ms"] = processed
+    return processed, attempted
+
 # Explicit MEXC instrument metadata is authoritative; ticker heuristics are a
 # narrow fallback for well-known currency/commodity/stablecoin base symbols.
 _STABLECOIN_BASES = {
@@ -520,6 +555,28 @@ def main() -> int:
     engine = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = engine
     spec.loader.exec_module(engine)
+
+    # A one-shot activation can re-arm a specifically named failed daily check.
+    # This changes only the in-memory attempt watermark; append-only ledger events,
+    # processed-bar history, account capital, and risk controls remain untouched.
+    if os.environ.get("BAB_RESET_DAILY_DECISION_WATERMARK", "").strip().lower() == "true":
+        expected_bar_ms = int(os.environ.get("BAB_RESET_DAILY_CHECK_BAR_MS", "0"))
+        original_load_state = engine._load_state
+
+        def load_state_with_one_shot_daily_reset(state_dir):
+            previous_state, previous_hash, probe_verified = original_load_state(state_dir)
+            processed_bar_ms, attempted_bar_ms = reset_failed_daily_decision_watermark(
+                previous_state, expected_bar_ms
+            )
+            print(
+                "[bab-daily-reset] re-armed failed daily check "
+                f"bar={attempted_bar_ms}; last_processed={processed_bar_ms}; "
+                "paper ledger and account history preserved",
+                flush=True,
+            )
+            return previous_state, previous_hash, probe_verified
+
+        engine._load_state = load_state_with_one_shot_daily_reset
 
     # GitHub's Git Data endpoints can briefly return a stale ref/tree immediately
     # after a successful ref update. Retry only that eventual-consistency symptom;
