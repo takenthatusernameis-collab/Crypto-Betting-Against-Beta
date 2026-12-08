@@ -5,6 +5,7 @@ from decimal import Decimal
 from high_vs_low.mexc_paper import Candidate, MEXCRankings
 from scripts.bab_mexc_paper_cycle import (
     rank_bab_mexc_universe,
+    bab_instrument_exclusion_reason,
     refresh_bab_rolling_history,
     filter_bab_positive_stop_longs,
     fetch_bab_tickers_with_rest_fallback,
@@ -66,6 +67,68 @@ def test_bab_selects_lowest_beta_long_and_highest_beta_short() -> None:
     assert result.executable_shorts[0].direction == "short"
     assert result.executable_longs[0].symbol != result.executable_shorts[0].symbol
 
+
+
+def test_bab_excludes_etfs_stablecoins_commodities_and_fx_but_keeps_negative_beta_equities() -> None:
+    start = 1_700_000_000_000
+    benchmark_returns = [0.012 * ((i % 7) - 3) for i in range(100)]
+    low_returns = [-0.25 * value for value in benchmark_returns]
+    medium_returns = [0.9 * value for value in benchmark_returns]
+    high_returns = [1.8 * value for value in benchmark_returns]
+    histories = {
+        1: _history(benchmark_returns, start),
+        2: _history(low_returns, start),
+        3: _history(medium_returns, start),
+        4: _history(high_returns, start),
+        5: _history([0.1 * value for value in benchmark_returns], start),
+        6: _history([0.2 * value for value in benchmark_returns], start),
+        7: _history([0.3 * value for value in benchmark_returns], start),
+        8: _history([0.4 * value for value in benchmark_returns], start),
+    }
+    instruments = [
+        {"instrument_id": 1, "symbol": "BTC_USDT", "base_asset": "BTC", "usdt_account_eligible": True},
+        {"instrument_id": 2, "symbol": "LOW_USDT", "base_asset": "LOW", "category": "equity", "usdt_account_eligible": True},
+        {"instrument_id": 3, "symbol": "MID_USDT", "base_asset": "MID", "category": "equity", "usdt_account_eligible": True},
+        {"instrument_id": 4, "symbol": "HIGH_USDT", "base_asset": "HIGH", "category": "equity", "usdt_account_eligible": True},
+        {"instrument_id": 5, "symbol": "SOXS_USDT", "base_asset": "SOXS", "category": "equity", "raw_display_name": "Direxion Daily Semiconductor Bear 3X Shares ETF", "usdt_account_eligible": True},
+        {"instrument_id": 6, "symbol": "USDC_USDT", "base_asset": "USDC", "category": "crypto", "usdt_account_eligible": True},
+        {"instrument_id": 7, "symbol": "XAU_USDT", "base_asset": "XAU", "category": "precious_metal", "usdt_account_eligible": True},
+        {"instrument_id": 8, "symbol": "EUR_USDT", "base_asset": "EUR", "category": "fx", "usdt_account_eligible": True},
+    ]
+    as_of = start + 100 * DAY
+    tickers = {iid: {"last_price": "100"} for iid in histories}
+
+    result = rank_bab_mexc_universe(
+        instruments, histories, tickers, Decimal("100"),
+        as_of_timestamp_ms=as_of,
+    )
+
+    assert result.executable_longs[0].symbol == "mexc:2"
+    assert result.executable_longs[0].distance_pct < 0
+    assert result.executable_shorts[0].symbol == "mexc:4"
+    assert {item.rsplit(":", 1)[-1] for item in result.excluded} >= {
+        "ETF", "STABLECOIN", "COMMODITY", "FX",
+    }
+    assert not any(
+        key in result.instruments_by_key
+        for key in ("mexc:5", "mexc:6", "mexc:7", "mexc:8")
+    )
+
+
+def test_bab_classification_uses_explicit_mexc_metadata_and_keeps_unknowns() -> None:
+    assert bab_instrument_exclusion_reason({
+        "symbol": "FUND_USDT",
+        "category": "equity",
+        "raw_category_labels": ["inverse ETF"],
+    }) == "ETF"
+    assert bab_instrument_exclusion_reason({
+        "symbol": "EUR_USDT",
+        "base_asset": "EUR",
+    }) == "FX"
+    assert bab_instrument_exclusion_reason({
+        "symbol": "MYSTERY_USDT",
+        "category": "unclassified",
+    }) is None
 
 def test_bab_requires_at_least_two_eligible_non_benchmark_contracts() -> None:
     start = 1_700_000_000_000
