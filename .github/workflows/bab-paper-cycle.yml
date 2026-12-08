@@ -33,6 +33,9 @@ jobs:
       BOOTSTRAP_BATCH_SIZE: "0"
       PYTHONUNBUFFERED: "1"
       PAPER_STATE_WRITE_ENABLED: "true"
+      # Set only by the explicit one-shot indirect reset activation commit.
+      BAB_RESET_DAILY_DECISION_WATERMARK: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[BAB_RESET_DAILY_CHECK]') }}
+      BAB_RESET_DAILY_CHECK_BAR_MS: "1796601600000"
       GITHUB_REPOSITORY: ${{ github.repository }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
