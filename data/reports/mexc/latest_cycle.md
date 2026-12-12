@@ -1,46 +1,86 @@
 # MEXC High-Low ATH/ATL Paper Research
 
-- Run (UTC): 2026-12-11T21:12:50.069000+00:00
-- Active cross-margin USDT perpetuals: not refreshed in snapshot mode
-- Bootstrap remaining: not refreshed in snapshot mode
-- History coverage gate: not checked in snapshot mode
+- Run (UTC): 2026-12-12T11:08:05.414993+00:00
+- Active cross-margin USDT perpetuals: 1099
+- Bootstrap remaining: 0
+- History coverage gate: True
 - State write mode: UNPROTECTED_SINGLE_WRITER_APPEND_ONLY
 - Paper simulation enabled: True
-- Decision: EMERGENCY_BOOK_FLATTENED
+- Decision: PAIR_REBUILT
 
 ## Research long ranking — closest to ATH
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
+| CYPHSTOCK_USDT | -5.494538038733134 | None |
+| BTW_USDT | -0.6463956259275606 | None |
+| CKB_USDT | -0.5227784095383925 | None |
+| O_USDT | -0.2615662745957666 | None |
+| AKE_USDT | -0.25804172070309483 | None |
+| FTNTSTOCK_USDT | -0.2564387340367312 | None |
+| BIIBSTOCK_USDT | -0.20260458608738008 | None |
+| ALGO_USDT | -0.19752751357955922 | None |
+| STRK_USDT | -0.18271732156983836 | None |
+| ACNSTOCK_USDT | -0.1819694162156282 | None |
+| KRSTOCK_USDT | -0.15035479596099094 | None |
+| TOYOTASTOCK_USDT | -0.11845498744574828 | None |
+| BMYSTOCK_USDT | -0.11777449230572054 | None |
+| FF_USDT | -0.10550647172992157 | None |
+| TAKEDASTOCK_USDT | -0.0929970783290505 | None |
+| ADBESTOCK_USDT | -0.09045414673334246 | None |
+| WENSTOCK_USDT | -0.09042821163452676 | None |
+| LMTSTOCK_USDT | -0.08843418347951917 | None |
+| CVSSTOCK_USDT | -0.08247634498017337 | None |
+| RBRKSTOCK_USDT | -0.07224441648330189 | None |
 
 ## Research short ranking — closest to ATL
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
+| EVAA_USDT | 3.2252872315046264 | None |
+| SI_USDT | 2.574911031785677 | None |
+| JCT_USDT | 2.21777883268195 | None |
+| CLAUDIA_USDT | 2.0433475196326194 | None |
+| IOTX_USDT | 1.97769047591736 | None |
+| PONS_USDT | 1.9497756234204326 | None |
+| LONGXIA_USDT | 1.7907658232883799 | None |
+| CATE_USDT | 1.7445647226543022 | None |
+| CHIP_USDT | 1.6316047648846894 | None |
+| NIULAI_USDT | 1.6216481259504623 | None |
+| USELESS_USDT | 1.6087633487861654 | None |
+| POWER_USDT | 1.5967649306751273 | None |
+| SKYAI_USDT | 1.5839047317503079 | None |
+| RAVE_USDT | 1.582763380066116 | None |
+| BULLA_USDT | 1.5716253365514645 | None |
+| AIA_USDT | 1.5414235740744606 | None |
+| EDGE_USDT | 1.472339732830699 | None |
+| MSTRSTOCK_USDT | 1.4668309776354298 | None |
+| LAB_USDT | 1.457027428312579 | None |
+| ANSEM_USDT | 1.4549274445842864 | None |
 
 ## Data completeness
 
-- Ticker coverage: 2
+- Ticker coverage: 1099
 - Missing latest daily bars: 0
-- All-time history verified: not refreshed
-- All-time history unverified: not refreshed
-- Observed missing daily timestamps: not refreshed
-- Missing provider listing timestamps: not refreshed
+- All-time history verified: 828
+- All-time history unverified: 271
+- Observed missing daily timestamps: 1319
+- Missing provider listing timestamps: 0
 - API failures: 0
-- Excluded/unranked records sampled: 0
+- Excluded/unranked records sampled: 50
 
 ## Portfolio accounting
 
 - Currency: USDT
-- Cash: 36.13882836000000000000000002
-- NAV: 36.13882836000000000000000002
+- Cash: 36.13180484000000000000000002
+- NAV: 36.13108484000000000000000002
 - Realized gross P&L: -63.03525999999999999999999999
-- Unrealized P&L: 0E-26
-- Fees paid: 0.82591164000
+- Unrealized P&L: -0.00072000000000000000000000
+- Fees paid: 0.83293516000
 - Confirmed funding: 0.00
-- Gross exposure: 0E+26
-- Net exposure: 0E+26
-- Open positions: 0
+- Gross exposure: 1.970186068733606283823942884
+- Net exposure: -0.02659648898601960715442498182
+- Open positions: 2
 - Closed trades: 28
 - Performance report status: METRICS_UNAVAILABLE
 
@@ -58,5 +98,6 @@
 | 2026-12-08T00:00:00+00:00 | 115.2907985400000000000000000 |
 | 2026-12-09T00:00:00+00:00 | 101.1467305800000000000000000 |
 | 2026-12-10T00:00:00+00:00 | 78.30246966000000000000000000 |
+| 2026-12-11T00:00:00+00:00 | 36.13108484000000000000000002 |
 
 No exchange orders were submitted. All execution records are simulated.
