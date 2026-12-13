@@ -10419,7 +10419,7 @@
       "last_bootstrap_error": null,
       "last_candle_timestamp_ms": 1797033600000,
       "last_checked_daily_bar_ms": 1797033600000,
-      "last_funding_timestamp_ms": 1797120000000,
+      "last_funding_timestamp_ms": 1797177600000,
       "last_seen_at_ms": 1797129851028,
       "maker_fee_rate": "0",
       "max_contracts": "391200",
@@ -49947,7 +49947,7 @@
       "last_bootstrap_error": null,
       "last_candle_timestamp_ms": 1797033600000,
       "last_checked_daily_bar_ms": 1797033600000,
-      "last_funding_timestamp_ms": 1797120000000,
+      "last_funding_timestamp_ms": 1797177600000,
       "last_seen_at_ms": 1797129851028,
       "maker_fee_rate": "0",
       "max_contracts": "7800",
@@ -60412,9 +60412,9 @@
   "last_daily_workflow_bar_ms": 1797033600000,
   "last_processed_daily_bar_ms": 1797033600000,
   "last_research_daily_bar_ms": 1797033600000,
-  "last_snapshot_ms": 1797130093004,
+  "last_snapshot_ms": 1797180163561,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1797130093004
+  "updated_at_ms": 1797180163561
 }
