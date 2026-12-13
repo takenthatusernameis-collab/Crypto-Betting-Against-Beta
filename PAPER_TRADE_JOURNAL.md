@@ -5,8 +5,8 @@
 - Account: `mexc-usdt-forward-bab-100usdt-v1`
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-13 02:48:53 UTC
-- Latest workflow: [49057821662](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/49057821662)
+- Generated: 2026-12-13 16:43:13 UTC
+- Latest workflow: [49135722587](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/49135722587)
 - Recorded primary events: **64**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
