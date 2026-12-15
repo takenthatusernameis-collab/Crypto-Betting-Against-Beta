@@ -8,41 +8,41 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-14 06:51:25 UTC
-- Latest workflow run: [49229702860](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/49229702860) · run #55, attempt 1 · success · schedule
+- Last report build: 2026-12-15 02:56:56 UTC
+- Latest workflow run: [49450253269](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/49450253269) · run #56, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-13 00:00:00 UTC
-- Latest account event: 2026-12-14 06:50:33 UTC
+- Latest account event: 2026-12-15 02:56:19 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC market-data coverage
 
 - Coverage state: **READY**
-- Active USDT-settled trading contracts: 1099
-- Contracts with at least 60 aligned daily beta returns: 951
-- Contracts excluded for insufficient rolling history: 148
-- Latest completed daily bar (UTC ms): 1797120000000
-- Portfolio decision status: `PAIR_REBUILT`
+- Active USDT-settled trading contracts: 1102
+- Contracts with at least 60 aligned daily beta returns: 956
+- Contracts excluded for insufficient rolling history: 146
+- Latest completed daily bar (UTC ms): 1797206400000
+- Portfolio decision status: `DAILY_REFRESH_BLOCKED:ExecutionImpactExceeded:Modeled shortfall 16.15160977710778507591256600 bps exceeds limit 10 bps`
 
 The full eligible USDT cross-section must pass the rolling-history, ticker and latest-bar gates before a daily portfolio decision.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
-\n### BAB daily ranking preview\n\nResearch ranks include assets excluded from executable sizing; execution eligibility is shown separately in exclusions.\n\n**Lowest-beta long candidates**\n- CYPHSTOCK_USDT: β(BTC)=-5.486009776545488\n- BTW_USDT: β(BTC)=-0.5938512133148106\n- CKB_USDT: β(BTC)=-0.5398785308865635\n\n**Highest-beta short candidates**\n- EVAA_USDT: β(BTC)=3.212399723272182\n- SI_USDT: β(BTC)=2.5639614468075482\n- JCT_USDT: β(BTC)=2.2060845311864026
+\n### BAB daily ranking preview\n\nResearch ranks include assets excluded from executable sizing; execution eligibility is shown separately in exclusions.\n\n**Lowest-beta long candidates**\n- CYPHSTOCK_USDT: β(BTC)=-5.32987120433538\n- O_USDT: β(BTC)=-0.6593851038057268\n- CKB_USDT: β(BTC)=-0.5787343821883492\n\n**Highest-beta short candidates**\n- EVAA_USDT: β(BTC)=3.216188258685417\n- SI_USDT: β(BTC)=2.577539549346906\n- JCT_USDT: β(BTC)=2.2445290508445543
 ## Current performance
 
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **44.99325608 USDT** |
-| Total return | -55.007% |
+| **NAV** | **42.39285608 USDT** |
+| Total return | -57.607% |
 | Cash | 45.12314608 USDT |
-| Unrealized P&L | -0.12989000 USDT |
+| Unrealized P&L | -2.73029000 USDT |
 | Fees paid | 0.86303392 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 0.00000000 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.991× NAV |
-| Net exposure | 0.013× NAV |
-| Current drawdown from risk-window peak | +0.000% |
+| Gross exposure | 1.916× NAV |
+| Net exposure | 0.075× NAV |
+| Current drawdown from risk-window peak | -5.780% |
 | Lifetime / cross-session maximum drawdown | -71.067% |
 | Worst risk-session maximum drawdown | -53.418% |
 | Sharpe ratio | Unavailable — sample gate not met |
@@ -87,13 +87,14 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-13 02:48:25 UTC | 35.39560720 | 42.81260720 | +0.000% | 2 |
 | 2026-12-14 00:00:00 UTC | 45.12260720 | 45.12260720 | +0.000% | 1 |
 | 2026-12-14 06:50:44 UTC | 44.99325608 | 44.99325608 | +0.000% | 1 |
+| 2026-12-15 00:00:00 UTC | 44.99325608 | 42.39285608 | -5.780% | 1 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| CYPHSTOCK_USDT | long | 4.2 | 10.603 | 10.593 | 44.490600 |
-| EVAA_USDT | short | 79.9 | 0.5632 | 0.5643 | 45.087570 |
+| CYPHSTOCK_USDT | long | 4.2 | 10.603 | 9.289 | 39.013800 |
+| EVAA_USDT | short | 79.9 | 0.5632 | 0.5283 | 42.211170 |
 
 ## Primary path — equal exposure
 
