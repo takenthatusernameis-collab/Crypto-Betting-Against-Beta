@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T19:41:57.336000+00:00",
+  "last_run_utc": "2026-12-17T01:08:33.646000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-bab-100usdt-v1",
     "cash": "44.25978074000000000000000002",
@@ -102,21 +102,19 @@
       }
     ],
     "daily_risk": {
-      "calendar_day_starting_nav": "42.39285608000000000000000002",
+      "calendar_day_starting_nav": "43.92054074000000000000000002",
       "calendar_day_starting_reference": "previous_utc_day_last_snapshot",
       "flatten_attempts": 0,
       "flattened": false,
-      "peak_nav": "44.17590074000000000000000002",
-      "peak_timestamp_ms": 1797414922654,
-      "risk_window_reset_at_ms": 1797414922654,
-      "risk_window_reset_reason": "daily_portfolio_full_refresh",
-      "starting_nav": "44.17590074000000000000000002",
-      "starting_reference": "daily_portfolio_full_refresh",
-      "starting_timestamp_ms": 1797414922654,
+      "peak_nav": "46.20294074000000000000000002",
+      "peak_timestamp_ms": 1797469713646,
+      "starting_nav": "43.92054074000000000000000002",
+      "starting_reference": "previous_utc_day_last_snapshot",
+      "starting_timestamp_ms": 1797465600000,
       "stop_reason": null,
       "stop_triggered": false,
       "stop_triggered_at_ms": null,
-      "utc_date": "2026-12-16"
+      "utc_date": "2026-12-17"
     },
     "emergency_liquidation_pending": false,
     "equity_curve": [
@@ -1297,16 +1295,263 @@
         "short_notional_usdt": "42.90816",
         "timestamp_ms": 1797450117336,
         "utc_date": "2026-12-16"
+      },
+      {
+        "daily_drawdown_pct": "0",
+        "daily_peak_nav": "46.20294074000000000000000002",
+        "daily_return_pct": "5.196657330590051382869199200",
+        "daily_starting_nav": "43.92054074000000000000000002",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_starting_nav": "43.92054074000000000000000002",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "1.911119911108930855469179384",
+        "long_notional_usdt": "45.1248",
+        "nav": "46.20294074000000000000000002",
+        "roi_pct": "-53.79705925999999999999999998",
+        "short_notional_usdt": "43.17456",
+        "timestamp_ms": 1797469713646,
+        "utc_date": "2026-12-17"
       }
     ],
     "fees_paid": "0.89594926000",
     "initial_capital": "100",
-    "last_decision_attempt_daily_bar_ms": 1797292800000,
+    "last_decision_attempt_daily_bar_ms": 1797379200000,
     "last_processed_daily_bar_ms": 1797292800000,
-    "last_snapshot_ms": 1797450117336,
+    "last_snapshot_ms": 1797469713646,
     "liquidation_shortfall_usdt": "0",
     "partial_realized_net_pnls": [],
-    "pending_entry_signal": null,
+    "pending_entry_signal": {
+      "attempt_count": 0,
+      "daily_bar_timestamp_ms": 1797379200000,
+      "executable_longs": [
+        {
+          "candidate_key": "mexc:2387",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-5.25428159210497",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2387,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1990",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.6444232500498318",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1990,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:340",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.5834375601640749",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 340,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1776",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.4077729786733668",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1776,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:541",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.28666721054404276",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 541,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:30",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.26829844330181246",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 30,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2190",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.264033470483854",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2190,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2201",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.1936318825780821",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2201,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1660",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.16284716400123841",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1660,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2450",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "long",
+          "distance_pct": "-0.13574834973830385",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2450,
+          "semi_cycle_direction": null
+        }
+      ],
+      "executable_shorts": [
+        {
+          "candidate_key": "mexc:1538",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "3.245462514624794",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1538,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2409",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "2.576012501909925",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2409,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1620",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "2.2417639276394916",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1620,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2472",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "2.1172774542979154",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2472,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:136",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.967628885461362",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 136,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2109",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.9429874755616534",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2109,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1790",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.8309135766544917",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1790,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:2250",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.632691462846636",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 2250,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:922",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.6244448516329082",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 922,
+          "semi_cycle_direction": null
+        },
+        {
+          "candidate_key": "mexc:1861",
+          "cycle_age": null,
+          "decision_timestamp_ms": 1797379200000,
+          "direction": "short",
+          "distance_pct": "1.6181082030009457",
+          "extreme_price": null,
+          "extreme_timestamp_ms": null,
+          "instrument_id": 1861,
+          "semi_cycle_direction": null
+        }
+      ],
+      "last_attempt_ms": null
+    },
     "positions": [
       {
         "category": "crypto",
@@ -1318,9 +1563,9 @@
         "instrument_id": 2387,
         "last_funding_timestamp_ms": 1797414922654,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "8.87",
-        "last_raw_unrealized_pnl_usdt": "-1.6080",
-        "last_recognized_unrealized_pnl_usdt": "-1.6080",
+        "last_mark_price": "9.401",
+        "last_raw_unrealized_pnl_usdt": "0.9408",
+        "last_recognized_unrealized_pnl_usdt": "0.9408",
         "leverage": "2",
         "liquidation_price": "4.8344660",
         "lowest_since_entry": "9.205",
@@ -1340,9 +1585,9 @@
         "instrument_id": 1538,
         "last_funding_timestamp_ms": 1797414922654,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.4832",
-        "last_raw_unrealized_pnl_usdt": "1.268759999999999999999999997",
-        "last_recognized_unrealized_pnl_usdt": "1.268759999999999999999999997",
+        "last_mark_price": "0.4862",
+        "last_raw_unrealized_pnl_usdt": "1.002359999999999999999999997",
+        "last_recognized_unrealized_pnl_usdt": "1.002359999999999999999999997",
         "leverage": "2",
         "liquidation_price": "0.7337945608108108108108108108",
         "lowest_since_entry": "0.4974878378378378378378378378",
@@ -1361,9 +1606,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "af568079c2ae386cce2d0240c98ad10a5635e6ddca00df4d5993ed6f6c93fac3",
-    "commit_sha": "d1ed0c190571ced6ffb5c91cc5007e29c0ae89b9",
+    "batch_hash": "a4310ba36e330ef0b8eed37b1484878e9de54a4826a073b7e0c754d10c0ffb4d",
+    "commit_sha": "7e4357fc2224f46adcefa76d991e2137081bddd0",
     "created": true,
-    "path": "events/2026/12/snapshot-1797450117336.json"
+    "path": "events/2026/12/risk-1797469713646.json"
   }
 }
