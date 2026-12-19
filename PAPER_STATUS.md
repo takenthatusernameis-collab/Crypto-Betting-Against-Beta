@@ -8,8 +8,8 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-19 20:22:30 UTC
-- Latest workflow run: [50535222571](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/50535222571) · run #74, attempt 1 · success · schedule
+- Last report build: 2026-12-19 23:13:10 UTC
+- Latest workflow run: [50552245292](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/50552245292) · run #75, attempt 1 · failure · schedule
 - Latest processed daily candle: 2026-12-18 00:00:00 UTC
 - Latest account event: 2026-12-19 20:21:53 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
