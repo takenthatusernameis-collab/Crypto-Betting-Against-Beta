@@ -8,39 +8,40 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-19 23:13:10 UTC
-- Latest workflow run: [50552245292](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/50552245292) · run #75, attempt 1 · failure · schedule
-- Latest processed daily candle: 2026-12-18 00:00:00 UTC
-- Latest account event: 2026-12-19 20:21:53 UTC
+- Last report build: 2026-12-20 01:59:21 UTC
+- Latest workflow run: [50567438034](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/50567438034) · run #76, attempt 1 · success · schedule
+- Latest processed daily candle: 2026-12-19 00:00:00 UTC
+- Latest account event: 2026-12-20 01:58:22 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC market-data coverage
 
-- Coverage state: **VERIFIED — SNAPSHOT ONLY**
+- Coverage state: **READY**
 - Active USDT-settled trading contracts: 1103
-- Contracts with at least 60 aligned daily beta returns: 962
-- Contracts excluded for insufficient rolling history: 141
-- Latest completed daily bar (UTC ms): 1797552000000
-- Portfolio decision status: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
+- Contracts with at least 60 aligned daily beta returns: 967
+- Contracts excluded for insufficient rolling history: 136
+- Latest completed daily bar (UTC ms): 1797638400000
+- Portfolio decision status: `PAIR_REBUILT`
 
-The complete eligible USDT universe is evaluated through the rolling-history gate at each daily decision. Snapshot-only runs reuse the last verified daily gate and do not recompute the ranking.
+The full eligible USDT cross-section must pass the rolling-history, ticker and latest-bar gates before a daily portfolio decision.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
+\n### BAB daily ranking preview\n\nResearch ranks include assets excluded from executable sizing; execution eligibility is shown separately in exclusions.\n\n**Lowest-beta long candidates**\n- CYPHSTOCK_USDT: β(BTC)=-5.113041515306293\n- O_USDT: β(BTC)=-0.916623058936139\n- AKE_USDT: β(BTC)=-0.8790211812988615\n\n**Highest-beta short candidates**\n- EVAA_USDT: β(BTC)=3.0729783956079\n- SI_USDT: β(BTC)=2.5292800370238897\n- JCT_USDT: β(BTC)=2.2597980576691947
 ## Current performance
 
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **49.68070656 USDT** |
-| Total return | -50.319% |
-| Cash | 47.43100656 USDT |
-| Unrealized P&L | +2.24970000 USDT |
-| Fees paid | 0.95164344 USDT |
+| **NAV** | **49.80138836 USDT** |
+| Total return | -50.199% |
+| Cash | 49.79516836 USDT |
+| Unrealized P&L | +0.00622000 USDT |
+| Fees paid | 0.97081164 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 0.00000000 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.827× NAV |
-| Net exposure | 0.032× NAV |
+| Gross exposure | 1.995× NAV |
+| Net exposure | 0.005× NAV |
 | Current drawdown from risk-window peak | +0.000% |
 | Lifetime / cross-session maximum drawdown | -71.067% |
 | Worst risk-session maximum drawdown | -53.418% |
@@ -95,13 +96,15 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-18 01:52:13 UTC | 47.00461730 | 45.08923730 | -7.713% | 5 |
 | 2026-12-19 00:00:00 UTC | 47.40957730 | 47.40957730 | +0.000% | 1 |
 | 2026-12-19 01:34:20 UTC | 47.31865656 | 49.68070656 | -13.519% | 5 |
+| 2026-12-20 00:00:00 UTC | 49.87508656 | 49.87508656 | +0.000% | 1 |
+| 2026-12-20 01:58:32 UTC | 49.80138836 | 49.80138836 | +0.000% | 1 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| CYPHSTOCK_USDT | long | 4.3 | 10.864 | 10.739 | 46.177700 |
-| EVAA_USDT | short | 87.1 | 0.5441 | 0.5121 | 44.603910 |
+| CYPHSTOCK_USDT | long | 4.6 | 10.773 | 10.768 | 49.532800 |
+| EVAA_USDT | short | 97.4 | 0.5116 | 0.5113 | 49.800620 |
 
 ## Primary path — equal exposure
 
@@ -117,7 +120,7 @@ At each rebalance, the quieter leg receives the larger share using inverse 30-co
 
 - Latest long / short allocation: **29.1% / 70.9%** of alternative gross notional.
 - Gross-exposure multiplier (fixed): **1.000×**.
-- Estimated base volatility reduction before leverage: **+23.48%**.
+- Estimated base volatility reduction before leverage: **+23.59%**.
 - Volatility observations used: **30**; status: `INVERSE_VOLATILITY_UNLEVERED`.
 
 ![Inverse-volatility alternative equity curve](alternative_path_equity_curve.svg)
@@ -126,7 +129,7 @@ At each rebalance, the quieter leg receives the larger share using inverse 30-co
 
 ## Next workflow action
 
-The latest daily decision has already been processed. Intervening five-minute runs only mark the existing paper positions and update equity, funding and risk; the next ranking occurs after a new completed UTC daily candle.
+The complete eligible USDT cross-section passed the rolling-history and execution-data gates for the latest daily decision. The next ranking occurs after a new completed UTC daily candle.
 
 The daily decision watermark is maintained by the persistent paper state. A new ranking is performed only after the next completed UTC daily candle and a passing rolling-window and execution-data gate.
 
