@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-22T09:37:49.973000+00:00",
+  "last_run_utc": "2026-12-22T17:12:51.363000+00:00",
   "portfolio_state": {
     "account_id": "mexc-usdt-forward-bab-100usdt-v1",
     "cash": "50.78668006000000000000000002",
@@ -1819,13 +1819,32 @@
         "short_notional_usdt": "50.79329",
         "timestamp_ms": 1797908198937,
         "utc_date": "2026-12-22"
+      },
+      {
+        "daily_drawdown_pct": "-8.635013634062114754412483120",
+        "daily_peak_nav": "50.76124006000000000000000002",
+        "daily_return_pct": "-4.170237715566713021454041010",
+        "daily_starting_nav": "48.39623824000000000000000002",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "daily_portfolio_full_refresh_retry",
+        "drawdown_window_starting_nav": "50.76124006000000000000000002",
+        "emergency_stop_flattened": false,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": false,
+        "gross_exposure": "2.151593425134856925523062323",
+        "long_notional_usdt": "47.3958",
+        "nav": "46.37800006000000000000000002",
+        "roi_pct": "-53.62199993999999999999999998",
+        "short_notional_usdt": "52.39080",
+        "timestamp_ms": 1797959571363,
+        "utc_date": "2026-12-22"
       }
     ],
     "fees_paid": "1.01011994000",
     "initial_capital": "100",
     "last_decision_attempt_daily_bar_ms": 1797811200000,
     "last_processed_daily_bar_ms": 1797724800000,
-    "last_snapshot_ms": 1797908198937,
+    "last_snapshot_ms": 1797959571363,
     "liquidation_shortfall_usdt": "0",
     "partial_realized_net_pnls": [],
     "pending_entry_signal": null,
@@ -1840,9 +1859,9 @@
         "instrument_id": 2387,
         "last_funding_timestamp_ms": 1797932277553,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "9.286",
-        "last_raw_unrealized_pnl_usdt": "0.0216",
-        "last_recognized_unrealized_pnl_usdt": "0.0216",
+        "last_mark_price": "8.777",
+        "last_raw_unrealized_pnl_usdt": "-2.7270",
+        "last_recognized_unrealized_pnl_usdt": "-2.7270",
         "leverage": "2",
         "liquidation_price": "4.8749064",
         "lowest_since_entry": "9.282",
@@ -1862,9 +1881,9 @@
         "instrument_id": 1538,
         "last_funding_timestamp_ms": 1797932277553,
         "last_liquidation_shortfall_usdt": "0",
-        "last_mark_price": "0.4316",
-        "last_raw_unrealized_pnl_usdt": "-0.04704",
-        "last_recognized_unrealized_pnl_usdt": "-0.04704",
+        "last_mark_price": "0.4455",
+        "last_raw_unrealized_pnl_usdt": "-1.68168",
+        "last_recognized_unrealized_pnl_usdt": "-1.68168",
         "leverage": "2",
         "liquidation_price": "0.636020",
         "lowest_since_entry": "0.4312",
@@ -1883,9 +1902,9 @@
   },
   "schema_version": 1,
   "state_event": {
-    "batch_hash": "d6d315410f44e80b204f14a106a43ffbfca3dd057d15924ad4c795129f5b1676",
-    "commit_sha": "1970d075303d12cb5730c57607bb3f5cad9d0c4f",
+    "batch_hash": "b6a2624857e684481d0325b70978ac98b75d06253e50c05dede5e894927f4cd3",
+    "commit_sha": "020bf7c54be1fb5ba93cc42b740136ec2dc374c7",
     "created": true,
-    "path": "events/2026/12/snapshot-1797932269973.json"
+    "path": "events/2026/12/snapshot-1797959571363.json"
   }
 }
