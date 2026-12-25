@@ -8,40 +8,39 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-25 00:29:40 UTC
-- Latest workflow run: [51693539540](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/51693539540) · run #97, attempt 1 · success · schedule
+- Last report build: 2026-12-25 06:38:40 UTC
+- Latest workflow run: [51740828898](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/51740828898) · run #98, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-24 00:00:00 UTC
-- Latest account event: 2026-12-25 00:27:49 UTC
+- Latest account event: 2026-12-25 06:37:45 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
 ## MEXC market-data coverage
 
-- Coverage state: **READY**
+- Coverage state: **VERIFIED — SNAPSHOT ONLY**
 - Active USDT-settled trading contracts: 1075
 - Contracts with at least 60 aligned daily beta returns: 961
 - Contracts excluded for insufficient rolling history: 114
 - Latest completed daily bar (UTC ms): 1798070400000
-- Portfolio decision status: `PAIR_REBUILT`
+- Portfolio decision status: `MONITORING_ONLY_NO_STRATEGY_DECISIONS`
 
-The full eligible USDT cross-section must pass the rolling-history, ticker and latest-bar gates before a daily portfolio decision.
+The complete eligible USDT universe is evaluated through the rolling-history gate at each daily decision. Snapshot-only runs reuse the last verified daily gate and do not recompute the ranking.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
-\n### BAB daily ranking preview\n\nResearch ranks include assets excluded from executable sizing; execution eligibility is shown separately in exclusions.\n\n**Lowest-beta long candidates**\n- CYPHSTOCK_USDT: β(BTC)=-4.458506233607361\n- O_USDT: β(BTC)=-1.0311545685205892\n- AKE_USDT: β(BTC)=-0.7792624507929661\n\n**Highest-beta short candidates**\n- SKYAI_USDT: β(BTC)=2.9227267675513415\n- EVAA_USDT: β(BTC)=2.6947061232983422\n- LONGXIA_USDT: β(BTC)=2.3645819581467458
 ## Current performance
 
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **91.29898428 USDT** |
-| Total return | -8.701% |
+| **NAV** | **92.95168428 USDT** |
+| Total return | -7.048% |
 | Cash | 91.36228428 USDT |
-| Unrealized P&L | -0.06330000 USDT |
+| Unrealized P&L | +1.58940000 USDT |
 | Fees paid | 1.09509572 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 0.00000000 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 1.991× NAV |
-| Net exposure | 0.002× NAV |
+| Gross exposure | 1.900× NAV |
+| Net exposure | 0.019× NAV |
 | Current drawdown from risk-window peak | +0.000% |
 | Lifetime / cross-session maximum drawdown | -71.067% |
 | Worst risk-session maximum drawdown | -53.418% |
@@ -107,14 +106,14 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-24 00:00:00 UTC | 64.05011974 | 73.43321974 | +0.000% | 1 |
 | 2026-12-24 14:54:47 UTC | 78.33542226 | 86.87942226 | +0.000% | 1 |
 | 2026-12-25 00:00:00 UTC | 91.34992226 | 91.34992226 | +0.000% | 1 |
-| 2026-12-25 00:28:01 UTC | 91.29898428 | 91.29898428 | +0.000% | 1 |
+| 2026-12-25 00:28:01 UTC | 91.29898428 | 92.95168428 | +0.000% | 2 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| CYPHSTOCK_USDT | long | 6.7 | 13.57 | 13.575 | 90.952500 |
-| SKYAI_USDT | short | 1210 | 0.07496 | 0.07504 | 90.798400 |
+| CYPHSTOCK_USDT | long | 6.7 | 13.57 | 13.316 | 89.217200 |
+| SKYAI_USDT | short | 1210 | 0.07496 | 0.07224 | 87.410400 |
 
 ## Primary path — equal exposure
 
@@ -139,7 +138,7 @@ At each rebalance, the quieter leg receives the larger share using inverse 30-co
 
 ## Next workflow action
 
-The complete eligible USDT cross-section passed the rolling-history and execution-data gates for the latest daily decision. The next ranking occurs after a new completed UTC daily candle.
+The latest daily decision has already been processed. Intervening five-minute runs only mark the existing paper positions and update equity, funding and risk; the next ranking occurs after a new completed UTC daily candle.
 
 The daily decision watermark is maintained by the persistent paper state. A new ranking is performed only after the next completed UTC daily candle and a passing rolling-window and execution-data gate.
 
