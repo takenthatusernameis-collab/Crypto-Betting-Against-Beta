@@ -5,9 +5,9 @@
 - Account: `mexc-usdt-forward-bab-100usdt-v1`
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
-- Generated: 2026-12-25 23:37:23 UTC
-- Latest workflow: [51865115980](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/51865115980)
-- Recorded primary events: **112**
+- Generated: 2026-12-26 03:25:42 UTC
+- Latest workflow: [51889485894](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/51889485894)
+- Recorded primary events: **116**
 
 | Timestamp (UTC) | Symbol | Side | Action | Quantity | Price | Fee (USDT) | Realized net P&L (USDT) | Funding (USDT) | Event ID |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -123,5 +123,9 @@
 | 2026-12-25 00:27:49 UTC | SKYAI_USDT | short | CLOSED | 930 | 0.08337688172043010752688172043 | 0.00000 | — | — | `daily_portfolio_decision-daily-1798070400000` |
 | 2026-12-25 00:28:01 UTC | CYPHSTOCK_USDT | long | OPENED | 6.7 | 13.57 | 0.0181838 | — | — | `daily_portfolio_decision-daily-1798070400000` |
 | 2026-12-25 00:28:01 UTC | SKYAI_USDT | short | OPENED | 1210 | 0.07496 | 0.00000 | — | — | `daily_portfolio_decision-daily-1798070400000` |
+| 2026-12-26 03:24:16 UTC | CYPHSTOCK_USDT | long | CLOSED | 6.7 | 13.57 | 0.0181838 | — | — | `daily_portfolio_decision-daily-1798156800000` |
+| 2026-12-26 03:24:16 UTC | SKYAI_USDT | short | CLOSED | 1210 | 0.07496 | 0.00000 | — | — | `daily_portfolio_decision-daily-1798156800000` |
+| 2026-12-26 03:24:28 UTC | CYPHSTOCK_USDT | long | OPENED | 5.6 | 13.109 | 0.01468208 | — | — | `daily_portfolio_decision-daily-1798156800000` |
+| 2026-12-26 03:24:28 UTC | SKYAI_USDT | short | OPENED | 840 | 0.08694 | 0.00000 | — | — | `daily_portfolio_decision-daily-1798156800000` |
 
 This journal covers only the primary paper account. The inverse-volatility alternative path has no separate trade journal, positions or event stream.
