@@ -8,10 +8,10 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-26 16:31:07 UTC
-- Latest workflow run: [51975444772](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/51975444772) · run #104, attempt 1 · success · schedule
+- Last report build: 2026-12-26 20:18:27 UTC
+- Latest workflow run: [52002774071](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/52002774071) · run #105, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-25 00:00:00 UTC
-- Latest account event: 2026-12-26 16:29:34 UTC
+- Latest account event: 2026-12-26 20:16:50 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -22,7 +22,7 @@
 - Contracts with at least 60 aligned daily beta returns: 967
 - Contracts excluded for insufficient rolling history: 107
 - Latest completed daily bar (UTC ms): 1798156800000
-- Portfolio decision status: `EMERGENCY_BOOK_FLATTENED`
+- Portfolio decision status: `EMERGENCY_STOP_ACTIVE_BOOK_ALREADY_FLAT`
 
 The complete eligible USDT universe is evaluated through the rolling-history gate at each daily decision. Snapshot-only runs reuse the last verified daily gate and do not recompute the ranking.
 The portfolio remains a paper simulation; all fills are simulated and no exchange orders are submitted.
@@ -108,7 +108,7 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-25 00:00:00 UTC | 91.34992226 | 91.34992226 | +0.000% | 1 |
 | 2026-12-25 00:28:01 UTC | 91.29898428 | 75.52518428 | -18.748% | 5 |
 | 2026-12-26 00:00:00 UTC | 73.82078428 | 73.82078428 | +0.000% | 1 |
-| 2026-12-26 03:24:28 UTC | 73.70934954 | 53.17694954 | -27.856% | 3 |
+| 2026-12-26 03:24:28 UTC | 73.70934954 | 53.14171770 | -27.904% | 4 |
 
 ## Open positions
 
