@@ -2128,6 +2128,25 @@
         "short_notional_usdt": "0",
         "timestamp_ms": 1798316210887,
         "utc_date": "2026-12-26"
+      },
+      {
+        "daily_drawdown_pct": "-27.90369467151317368686686147",
+        "daily_peak_nav": "73.70934954000000000000000002",
+        "daily_return_pct": "-29.63708965875031692143790423",
+        "daily_starting_nav": "75.52518428000000000000000002",
+        "daily_starting_reference": "previous_utc_day_last_snapshot",
+        "drawdown_window_reference": "daily_portfolio_full_refresh",
+        "drawdown_window_starting_nav": "73.70934954000000000000000002",
+        "emergency_stop_flattened": true,
+        "emergency_stop_newly_triggered": false,
+        "emergency_stop_triggered": true,
+        "gross_exposure": "0E+26",
+        "long_notional_usdt": "0",
+        "nav": "53.14171770000000000000000002",
+        "roi_pct": "-46.85828229999999999999999998",
+        "short_notional_usdt": "0",
+        "timestamp_ms": 1798328605647,
+        "utc_date": "2026-12-26"
       }
     ],
     "fees_paid": "1.14226230000",
@@ -2173,7 +2192,7 @@
     "nav": "53.14171770000000000000000002",
     "roi_pct": "-46.85828229999999999999999998",
     "short_notional_usdt": "0",
-    "timestamp_ms": 1798316210887,
+    "timestamp_ms": 1798328605647,
     "utc_date": "2026-12-26"
   },
   "position_ticker_errors": [],
@@ -2182,12 +2201,12 @@
   "research_long_top": [],
   "research_refresh_performed": false,
   "research_short_top": [],
-  "run_utc": "2026-12-26T20:16:50.887000+00:00",
+  "run_utc": "2026-12-26T23:43:25.647000+00:00",
   "state_event": {
-    "batch_hash": "e34b6038c730444e0dc294c1a196ab7546f89b8779a4093c31a2951cdb79c17f",
-    "commit_sha": "822e9a07a295b4dd142e6a0b2995b6b658f63099",
+    "batch_hash": "8768f284397ab71cf4b78a24efc96b05865077862a7ca611fe199349637db864",
+    "commit_sha": "3e2cc5a02160537dec98b820afc65a29cab5f459",
     "created": true,
-    "path": "events/2026/12/snapshot-1798316210887.json"
+    "path": "events/2026/12/snapshot-1798328605647.json"
   },
   "state_write_mode": "UNPROTECTED_SINGLE_WRITER_APPEND_ONLY",
   "ticker_coverage": 0,
