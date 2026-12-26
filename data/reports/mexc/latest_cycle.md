@@ -1,12 +1,12 @@
 # MEXC High-Low ATH/ATL Paper Research
 
-- Run (UTC): 2026-12-26T16:29:34.269000+00:00
+- Run (UTC): 2026-12-26T20:16:50.887000+00:00
 - Active cross-margin USDT perpetuals: not refreshed in snapshot mode
 - Bootstrap remaining: not refreshed in snapshot mode
 - History coverage gate: not checked in snapshot mode
 - State write mode: UNPROTECTED_SINGLE_WRITER_APPEND_ONLY
 - Paper simulation enabled: True
-- Decision: EMERGENCY_BOOK_FLATTENED
+- Decision: EMERGENCY_STOP_ACTIVE_BOOK_ALREADY_FLAT
 
 ## Research long ranking — closest to ATH
 
@@ -20,7 +20,7 @@
 
 ## Data completeness
 
-- Ticker coverage: 2
+- Ticker coverage: 0
 - Missing latest daily bars: 0
 - All-time history verified: not refreshed
 - All-time history unverified: not refreshed
