@@ -1,85 +1,45 @@
 # MEXC High-Low ATH/ATL Paper Research
 
-- Run (UTC): 2026-12-27T02:58:10.701387+00:00
-- Active cross-margin USDT perpetuals: 1073
-- Bootstrap remaining: 0
-- History coverage gate: True
+- Run (UTC): 2026-12-27T09:32:11.710000+00:00
+- Active cross-margin USDT perpetuals: not refreshed in snapshot mode
+- Bootstrap remaining: not refreshed in snapshot mode
+- History coverage gate: not checked in snapshot mode
 - State write mode: UNPROTECTED_SINGLE_WRITER_APPEND_ONLY
 - Paper simulation enabled: True
-- Decision: PAIR_REBUILT
+- Decision: MONITORING_ONLY_NO_STRATEGY_DECISIONS
 
 ## Research long ranking — closest to ATH
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
-| CYPHSTOCK_USDT | -4.4486947236818 | None |
-| O_USDT | -1.0347387108370143 | None |
-| AKE_USDT | -0.7689300121536211 | None |
-| BTW_USDT | -0.6821847497928656 | None |
-| CKB_USDT | -0.6019123274220594 | None |
-| STRK_USDT | -0.32167320964804835 | None |
-| FTNTSTOCK_USDT | -0.2359707228475011 | None |
-| ALGO_USDT | -0.20901181952143763 | None |
-| BIIBSTOCK_USDT | -0.1936996416131731 | None |
-| ACNSTOCK_USDT | -0.11836674593343013 | None |
-| NETSTOCK_USDT | -0.11179853040883307 | None |
-| RBRKSTOCK_USDT | -0.11004440261827757 | None |
-| KRSTOCK_USDT | -0.1001488030880173 | None |
-| MERL_USDT | -0.08410461132832182 | None |
-| TOYOTASTOCK_USDT | -0.08091103384492516 | None |
-| CAHSTOCK_USDT | -0.07813215315064342 | None |
-| ZSSTOCK_USDT | -0.07405093847138025 | None |
-| TAKEDASTOCK_USDT | -0.07173353909707329 | None |
-| CTSHSTOCK_USDT | -0.06285254723823179 | None |
-| LMTSTOCK_USDT | -0.05651765763395075 | None |
 
 ## Research short ranking — closest to ATL
 
 | Symbol | Distance (%) | Extreme price |
 |---|---:|---:|
-| SKYAI_USDT | 2.928874470125974 | None |
-| EVAA_USDT | 2.715201434500564 | None |
-| LONGXIA_USDT | 2.3902245363492893 | None |
-| SI_USDT | 2.3030869333825574 | None |
-| JCT_USDT | 2.1682222943341563 | None |
-| PONS_USDT | 1.9778724733561064 | None |
-| IOTX_USDT | 1.7905906848410533 | None |
-| POWER_USDT | 1.7590483036240756 | None |
-| CLAUDIA_USDT | 1.7190763413523644 | None |
-| NIULAI_USDT | 1.5646564053835699 | None |
-| BULLA_USDT | 1.5433928595977853 | None |
-| H_USDT | 1.5182530392134483 | None |
-| RAVE_USDT | 1.517931470948341 | None |
-| CHIP_USDT | 1.5033543010892019 | None |
-| MARSCOIN_USDT | 1.4979197595814155 | None |
-| LAB_USDT | 1.4944258119439813 | None |
-| USELESS_USDT | 1.475484439168296 | None |
-| HAJIMI_USDT | 1.4184190954873983 | None |
-| STAR_USDT | 1.4139246779035546 | None |
-| MSTRSTOCK_USDT | 1.4044478215031277 | None |
 
 ## Data completeness
 
-- Ticker coverage: 1073
+- Ticker coverage: 2
 - Missing latest daily bars: 0
-- All-time history verified: 802
-- All-time history unverified: 271
-- Observed missing daily timestamps: 945
-- Missing provider listing timestamps: 0
+- All-time history verified: not refreshed
+- All-time history unverified: not refreshed
+- Observed missing daily timestamps: not refreshed
+- Missing provider listing timestamps: not refreshed
 - API failures: 0
-- Excluded/unranked records sampled: 50
+- Excluded/unranked records sampled: 0
 
 ## Portfolio accounting
 
 - Currency: USDT
 - Cash: 53.13129144000000000000000002
-- NAV: 52.94809144000000000000000002
+- NAV: 50.46749144000000000000000002
 - Realized gross P&L: -45.71601999999999999999999999
-- Unrealized P&L: -0.18320000000000000000000000
+- Unrealized P&L: -2.66380000000000000000000000
 - Fees paid: 1.15268856000
 - Confirmed funding: 0.00
-- Gross exposure: 1.980305562454849458498253284
-- Net exposure: -0.01160004040364707808625783396
+- Gross exposure: 2.151214512595159812048704435
+- Net exposure: -0.06132264377910201117775232933
 - Open positions: 2
 - Closed trades: 58
 - Performance report status: METRICS_UNAVAILABLE
