@@ -8,10 +8,10 @@
 - Strategy generation: `crypto-bab-low-beta-long-high-beta-short-v1`
 - Starting capital: **100.00000000 USDT**
 - Account state: **INITIALIZED — FORWARD PAPER**
-- Last report build: 2026-12-31 18:16:36 UTC
-- Latest workflow run: [53015094102](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/53015094102) · run #124, attempt 1 · success · schedule
+- Last report build: 2026-12-31 23:40:08 UTC
+- Latest workflow run: [53056615866](https://github.com/takenthatusernameis-collab/Crypto-Betting-Against-Beta/actions/runs/53056615866) · run #125, attempt 1 · success · schedule
 - Latest processed daily candle: 2026-12-29 00:00:00 UTC
-- Latest account event: 2026-12-31 18:15:17 UTC
+- Latest account event: 2026-12-31 23:38:58 UTC
 - Primary execution journal: [PAPER_TRADE_JOURNAL.md](PAPER_TRADE_JOURNAL.md)
 
 
@@ -31,17 +31,17 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | Metric | Value |
 |---|---:|
 | Initial capital | 100.00000000 USDT |
-| **NAV** | **196.92134454 USDT** |
-| Total return | +96.921% |
+| **NAV** | **207.97074454 USDT** |
+| Total return | +107.971% |
 | Cash | 212.84754454 USDT |
-| Unrealized P&L | -15.92620000 USDT |
+| Unrealized P&L | -4.87680000 USDT |
 | Fees paid | 1.33253546 USDT |
 | Confirmed funding | +0.00000000 USDT |
 | Cumulative modeled liquidation shortfall | 0.00000000 USDT |
 | Margin model | `isolated_simulation_95pct_initial_margin_loss_cap` |
-| Gross exposure | 2.020× NAV |
-| Net exposure | 0.090× NAV |
-| Current drawdown from risk-window peak | -7.684% |
+| Gross exposure | 1.895× NAV |
+| Net exposure | 0.032× NAV |
+| Current drawdown from risk-window peak | -2.504% |
 | Lifetime / cross-session maximum drawdown | -71.067% |
 | Worst risk-session maximum drawdown | -53.418% |
 | Sharpe ratio | Unavailable — sample gate not met |
@@ -118,14 +118,14 @@ The portfolio remains a paper simulation; all fills are simulated and no exchang
 | 2026-12-30 00:00:00 UTC | 150.84386960 | 150.84386960 | +0.000% | 1 |
 | 2026-12-30 02:56:50 UTC | 150.55114978 | 205.81234978 | -2.394% | 4 |
 | 2026-12-31 00:00:00 UTC | 205.81234978 | 214.59454978 | +0.000% | 1 |
-| 2026-12-31 10:44:51 UTC | 213.31254454 | 196.92134454 | -7.684% | 1 |
+| 2026-12-31 10:44:51 UTC | 213.31254454 | 207.97074454 | -7.684% | 2 |
 
 ## Open positions
 
 | Symbol | Side | Quantity | Entry price | Mark | Notional (USDT) |
 |---|---|---:|---:|---:|---:|
-| CYPHSTOCK_USDT | long | 9.8 | 21.60046938775510204081632653 | 19.392 | 190.041600 |
-| SKYAI_USDT | short | 11910 | 0.01793 | 0.01745 | 207.829500 |
+| CYPHSTOCK_USDT | long | 9.8 | 21.60046938775510204081632653 | 19.766 | 193.706800 |
+| SKYAI_USDT | short | 11910 | 0.01793 | 0.01683 | 200.445300 |
 
 ## Primary path — equal exposure
 
