@@ -61540,9 +61540,9 @@
   "last_daily_workflow_bar_ms": 1798588800000,
   "last_processed_daily_bar_ms": 1798502400000,
   "last_research_daily_bar_ms": 1798588800000,
-  "last_snapshot_ms": 1798686840666,
+  "last_snapshot_ms": 1798713885556,
   "provider": "mexc",
   "schema_version": 1,
   "selected_provider": "mexc",
-  "updated_at_ms": 1798686840666
+  "updated_at_ms": 1798713885556
 }
